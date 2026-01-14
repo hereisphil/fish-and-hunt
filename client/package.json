@@ -1,0 +1,33 @@
+{
+    "name": "fish-and-hunt",
+    "version": "1.0.0",
+    "description": "",
+    "scripts": {
+        "dev": "vite",
+        "start": "vite",
+        "build": "vite build",
+        "lint": "eslint",
+        "preview": "vite preview"
+    },
+    "devDependencies": {
+        "@types/react": "^18.2.18",
+        "@types/react-dom": "^18.2.7",
+        "@vitejs/plugin-react": "^4.0.4",
+        "eslint": "^8.46.0",
+        "eslint-plugin-react": "^7.33.1",
+        "eslint-plugin-react-hooks": "^4.6.0",
+        "eslint-plugin-react-refresh": "^0.4.3",
+        "sass": "^1.93.2",
+        "vite": "^4.4.8"
+    },
+    "dependencies": {
+        "@react-google-maps/api": "^2.20.7",
+        "bootstrap": "^5.3.8",
+        "prop-types": "^15.8.1",
+        "react": "^18.2.0",
+        "react-dom": "^18.2.0",
+        "react-hot-toast": "^2.6.0",
+        "react-icons": "^5.5.0",
+        "react-router-dom": "^6.18.0"
+    }
+}
